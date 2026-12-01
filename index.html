@@ -528,7 +528,20 @@ function toggleEPP() {
         info.style.display = "none";
     }
 }
-</script>   
+</script>
+    <script>
+
+const noticia = {
+titulo: "Seguridad Laboral: Importancia de la Capacitación Continua",
+texto: "La formación periódica de los trabajadores fortalece la prevención de riesgos y mejora la cultura de seguridad.",
+link: "https://www.ilo.org"
+};
+
+document.getElementById("titulo-noticia").textContent = noticia.titulo;
+document.getElementById("texto-noticia").textContent = noticia.texto;
+document.getElementById("link-noticia").href = noticia.link;
+
+</script>
 
 </body>
 
